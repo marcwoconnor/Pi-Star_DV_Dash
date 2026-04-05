@@ -34,6 +34,7 @@ if ($_SERVER["PHP_SELF"] == "/admin/power.php") {
     <meta http-equiv="Expires" content="0" />
     <title>Pi-Star - <?php echo $lang['digital_voice']." ".$lang['dashboard']." - ".$lang['power'];?></title>
     <link rel="stylesheet" type="text/css" href="css/pistar-css.php" />
+    <link rel="stylesheet" type="text/css" href="css/nexus-theme.css?version=1.0" />
   </head>
   <body>
   <div class="container">

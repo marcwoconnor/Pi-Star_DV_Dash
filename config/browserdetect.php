@@ -12,4 +12,6 @@ if(empty($_SERVER['HTTP_USER_AGENT'])) {
     print "    <link rel=\"stylesheet\" type=\"text/css\" media=\"screen and (max-width: 829px)\" href=\"css/pistar-css-mini.php?version=0.95\" />\n";
   }
 }
+// Nexus dark theme overlay - loaded after base CSS to override
+print "    <link rel=\"stylesheet\" type=\"text/css\" href=\"css/nexus-theme.css?version=1.0\" />\n";
 ?>

@@ -45,6 +45,7 @@ $configPistarRelease = parse_ini_file($pistarReleaseConfig, true);
     <meta name="robots" content="follow" />
     <meta name="language" content="English" />
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <?php echo "<meta name=\"generator\" content=\"$progname $rev\" />\n"; ?>
     <meta name="Author" content="Hans-J. Barthen (DL5DI), Kim Huebel (DG9VH) and Andy Taylor (MW0MWZ)" />
     <meta name="Description" content="Pi-Star Dashboard" />
